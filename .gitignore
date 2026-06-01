@@ -1,0 +1,5 @@
+.env
+nova_env/
+__pycache__/
+*.pyc
+.DS_Store
